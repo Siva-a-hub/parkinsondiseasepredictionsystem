@@ -1,0 +1,8 @@
+Flask
+pandas
+reportlab
+librosa
+matplotlib
+numpy
+scipy
+soundfile
